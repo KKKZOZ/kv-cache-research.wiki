@@ -1,8 +1,8 @@
 ## 实验环境
-OS: Ubuntu 22.04
-vCPU: 4
-内存: 20GiB
-硬盘空间: 50GiB
+- OS: Ubuntu 22.04
+- vCPU: 4
+- 内存: 20GiB
+- 硬盘空间: 50GiB
 
 ## 实验组成
 
